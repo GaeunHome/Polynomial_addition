@@ -8,9 +8,9 @@
 
 f(x,y)= -2.2 + 4.7x<sup>0</sup>y<sup>3</sup> - 1.1x<sup>4</sup>y<sup>2</sup>
 
-這是一個二元多次方程式。
+這是一個二元多次多項式。
 
-假設函數中 *x* 和 *y* 的次方最多是 10，且最多有 20 項。以下是可以用來紀錄一個多元二次方程式的兩種可能格式：
+假設函數中 *x* 和 *y* 的次方最多是 10，且最多有 20 項。以下是可以用來紀錄一個二元多次多項式的兩種可能格式：
 
 ### 格式 A：用三個陣列紀錄
 
@@ -97,13 +97,16 @@ f(x,y)= -2.2 + 4.7x<sup>0</sup>y<sup>3</sup> - 1.1x<sup>4</sup>y<sup>2</sup>
 
 ```
 Polynomial_addition/
-├── polynomial_addition.c   # 主程式
+├── src/
+│   └── polynomial_addition.c   # 主程式
+├── .gitignore
 └── README.md
 ```
 
 ## 編譯與執行
 
 ```bash
-gcc -o polynomial_addition polynomial_addition.c
-./polynomial_addition
+mkdir -p build
+gcc -o build/polynomial_addition src/polynomial_addition.c
+./build/polynomial_addition
 ```
